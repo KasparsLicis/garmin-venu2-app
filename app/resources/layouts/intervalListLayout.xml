@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<layout id="intervalListLayout">
+    <label id="intervalItemLabel"
+           x="center"
+           y="0"
+           font="Graphics.FONT_SMALL"
+           justification="Graphics.TEXT_JUSTIFY_CENTER"
+           color="Graphics.COLOR_WHITE"
+           text="00:00" />
+</layout>

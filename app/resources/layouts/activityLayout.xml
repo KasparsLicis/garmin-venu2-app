@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<layout id="activityLayout">
+    <label id="title"
+           x="center"
+           y="center"
+           font="Graphics.FONT_MEDIUM"
+           justification="Graphics.TEXT_JUSTIFY_CENTER"
+           text="Hello" />
+</layout>

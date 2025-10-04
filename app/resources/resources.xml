@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<resources>
+  <drawables>
+    <!-- note the drawables/ prefix -->
+    <bitmap id="LauncherIcon" filename="drawables/launcher_icon.png" />
+  </drawables>
+
+  <strings>
+    <string id="app_name">My Time Track</string>
+  </strings>
+
+  <layouts>
+    <layout id="activityLayout">layouts/activityLayout.xml</layout>
+    <layout id="summaryLayout">layouts/summaryLayout.xml</layout>
+    <layout id="intervalListLayout">layouts/intervalListLayout.xml</layout>
+  </layouts>
+</resources>

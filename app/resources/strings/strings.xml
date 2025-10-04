@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<strings>
+    <string id="app_name">My Time Track</string>
+    <string id="label_interval">INTERVAL</string>
+    <string id="label_heart_rate">HEART RATE</string>
+    <string id="label_total">TOTAL</string>
+    <string id="placeholder_hr">--</string>
+    <string id="summary_title">Summary</string>
+    <string id="summary_intervals">Intervals</string>
+    <string id="summary_hint">Press BACK to page intervals</string>
+    <string id="summary_no_intervals">No intervals recorded</string>
+    <string id="error_recording_failed">Unable to start activity recording</string>
+    <string id="paused_overlay">PAUSED</string>
+</strings>

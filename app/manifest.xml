@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<iq:manifest xmlns:iq="http://www.garmin.com/xml/connectiq" version="1">
+    <iq:application id="d56d8beb721d413fa8d61fd49b008d9e" name="@Strings.app_name" type="watch-app" minSdkVersion="5.0.0" version="1.0.0" entry="MyTimeTrackApp" launcherIcon="@Drawables.LauncherIcon">
+        <iq:products>
+            <iq:product id="venu2"/>
+        </iq:products>
+        <iq:permissions>
+            <iq:uses-permission id="Background"/>
+            <iq:uses-permission id="Fit"/>
+            <iq:uses-permission id="Sensor"/>
+            <iq:uses-permission id="SensorHistory"/>
+        </iq:permissions>
+        <iq:languages>
+                                                <iq:language>eng</iq:language>
+        </iq:languages>
+        <!-- optional; keep only if you actually use barrels -->
+        <iq:barrels/>
+    </iq:application>
+</iq:manifest>

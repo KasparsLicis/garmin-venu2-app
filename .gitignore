@@ -1,0 +1,9 @@
+# Build artifacts
+build/
+bin/
+build-debug-zip-extracted/
+build/**/*.log
+*.log
+*.prg
+*.iq
+*.zip

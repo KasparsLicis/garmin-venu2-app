@@ -1,0 +1,6 @@
+# Point to the manifest file inside /app
+project.manifest = ./app/manifest.xml
+
+# Source and resources also live under /app
+base.sourcePath   = ./app/source
+base.resourcePath = ./app/resources
